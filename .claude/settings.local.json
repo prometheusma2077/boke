@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const fm = require\\('front-matter'\\); const r = fm\\('---\\\\ndate: 2026-05-10\\\\n---\\\\nbody'\\); console.log\\(JSON.stringify\\(r.attributes\\)\\)\")",
+      "Bash(npx vitest *)",
+      "Bash(npx vite *)",
+      "Bash(curl -s http://localhost:4000/)",
+      "Bash(curl -s http://localhost:4000/post/hello-world)",
+      "Bash(curl -s http://localhost:4000/tag/Vue)",
+      "Bash(curl -s http://localhost:4000/about)",
+      "Bash(rm -rf dist)",
+      "Bash(npm run *)"
+    ]
+  }
+}
